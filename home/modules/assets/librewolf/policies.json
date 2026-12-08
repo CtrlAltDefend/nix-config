@@ -1,0 +1,19 @@
+{
+  "policies": {
+    "Preferences": {
+      "xpinstall.signatures.required": {
+        "Value": false,
+        "Status": "locked"
+      }
+    },
+    "ExtensionSettings": {
+      "*": {
+        "installation_mode": "allowed",
+        "install_sources": [
+          "https://addons.mozilla.org/*",
+          "https://extensions.internal/*"
+        ]
+      }
+    }
+  }
+}
