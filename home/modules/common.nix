@@ -37,6 +37,7 @@
 
      # browsers
      firefox
+     librewolf
 
      # IDEs
      vscode
@@ -86,6 +87,8 @@
      slurp
      flameshot
      shotman
+
+     affine
 
      # note taking tui
 #     shiki
