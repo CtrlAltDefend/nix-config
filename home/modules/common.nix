@@ -37,7 +37,6 @@
 
      # browsers
      firefox
-     librewolf
 
      # IDEs
      vscode

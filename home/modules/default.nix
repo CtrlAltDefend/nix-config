@@ -3,6 +3,7 @@
 {
   imports = [
     ./common.nix
+    ./librewolf.nix
     ./kitty.nix
     ./hyprland.nix
     ./hyprdynamicmonitors.nix
