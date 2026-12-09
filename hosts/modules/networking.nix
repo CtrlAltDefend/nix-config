@@ -12,6 +12,7 @@ in
   networking.hosts = {
     "10.2.56.39" = [ "rakun-test" ];
     "10.2.56.38" = [ "rakun-prod" ];
+    "127.0.0.1" = [ "extensions.internal" ]; # for test of browser-extensions-store
   };
 
   # Configure network proxy if necessary

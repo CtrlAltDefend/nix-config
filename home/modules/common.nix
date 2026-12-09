@@ -6,6 +6,8 @@
    
    home.packages = with pkgs; [
 
+
+
      # window-manager related
      waybar
      brightnessctl
@@ -47,6 +49,13 @@
      nodejs_24
      pnpm
      yarn
+
+     # golang
+     go
+     gopls
+     gotools
+     delve
+     golangci-lint
 
      # python
      python313Packages.huggingface-hub
